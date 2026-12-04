@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon-1024.png" width="112" alt="HyperMusic">
+<img src="assets/icon-rounded.png" width="112" alt="HyperMusic">
 
 # HyperMusic · 澎湃音乐
 
