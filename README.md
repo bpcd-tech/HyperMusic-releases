@@ -13,6 +13,8 @@
 <img alt="platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20HarmonyOS-2f81f7?style=flat-square">
 <img alt="languages" src="https://img.shields.io/badge/languages-12-2ea043?style=flat-square">
 
+[界面](#界面) · [下载](#下载) · [平台与安装包](#平台与安装包) · [安装](#安装) · [校验](#校验) · [版本发布](#版本发布) · [常见问题](#常见问题)
+
 </div>
 
 > ### 关于本仓库
