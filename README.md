@@ -8,9 +8,7 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
-<a href="https://dl.bpcd.tech/releases/r2-index.html"><img alt="国际线路" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%9B%BD%E9%99%85%E7%BA%BF%E8%B7%AF%20dl.bpcd.tech-4c8bf5?style=flat-square"></a>
-<a href="https://dl.bpcd.site/releases/index.html"><img alt="国内线路" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%9B%BD%E5%86%85%E7%BA%BF%E8%B7%AF%20dl.bpcd.site-ff6b35?style=flat-square"></a>
-<a href="../../releases"><img alt="Releases" src="https://img.shields.io/badge/releases-GitHub-181717?style=flat-square&logo=github"></a>
+<a href="../../releases"><img alt="下载" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-GitHub%20Releases-181717?style=flat-square&logo=github"></a>
 
 <img alt="platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20HarmonyOS-2f81f7?style=flat-square">
 <img alt="languages" src="https://img.shields.io/badge/languages-12-2ea043?style=flat-square">
@@ -67,13 +65,13 @@
 
 ## 下载
 
-| 线路 | 地址 | 适用 |
-| --- | --- | --- |
-| 🌍 国际 | <https://dl.bpcd.tech/releases/r2-index.html> | 海外网络（Cloudflare R2） |
-| 🇨🇳 国内 | <https://dl.bpcd.site/releases/index.html> | 中国大陆网络（阿里云 OSS） |
-| 🗄 归档 | [GitHub Releases](../../releases) | 历史版本与校验，下载速度不保证 |
+所有安装包统一发布在 **[GitHub Releases](../../releases)**：
 
-三条线路的内容完全一致，逐字节可校验。国内访问请优先用国内线路。macOS、Linux、iOS 版本及商店入口请以官网下载页为准。
+- 最新版本：[Releases](../../releases/latest)
+- 每个正式版本一个独立 tag（`v<版本号>`），附件包含该版本所有平台的安装包；
+- 官网下载入口和 App 内更新检查都会指向这里。
+
+macOS、Linux、iOS 版本及商店入口请以官网下载页为准。
 
 ## 平台与安装包
 
@@ -101,32 +99,30 @@
 
 ## 校验
 
-每个版本目录下都附有 `SHA256SUMS.txt`，下载后可逐字节核对：
+每个 GitHub Release 的正文都附有各安装包的 SHA-256 校验值，下载后可直接核对：
 
 ```bash
 # Linux / macOS
-sha256sum -c SHA256SUMS.txt
+sha256sum hyper_music-*.msix
 
 # Windows PowerShell
 Get-FileHash .\hyper_music-*.msix -Algorithm SHA256
 ```
 
-清单同时以 JSON 形式发布：`manifest.json`（国内线路）与 `r2-manifest.json`（国际线路），可直接接入自动更新。
-
 ## 版本发布
 
-每个正式版本在 [GitHub Releases](../../releases) 建立独立 tag（`v<版本号>`），附件包含该版本所有平台的安装包；Release 正文会提供「平台 × 架构」下载表与本版本更新内容，便于按设备选择正确安装包。
+每个正式版本在 [GitHub Releases](../../releases) 建立独立 tag（`v<版本号>`），附件包含该版本所有平台的安装包；Release 正文提供「平台 × 架构」下载表、SHA-256 校验值和本版本更新内容，官网与 App 内更新检查统一使用这里的下载地址。
 
 ## 常见问题
 
 **为什么 GitHub 上没有源码？**
 HyperMusic 以闭源方式分发。本仓库只承担「把安装包送到用户手上并保证可校验」这一件事。
 
-**三条线路的包是同一个文件吗？**
-是。同一版本在三处发布的文件大小与 SHA256 完全一致，任意一条线路下载的包可以互相校验。
+**官网页面的下载按钮指向哪里？**
+指向 GitHub Releases 中对应版本的安装包；所有平台和历史版本都在本仓库 Releases 中。
 
-**Release 和下载站会同时更新吗？**
-下载站是主发布通道，GitHub Releases 作为归档镜像同步；极少数情况下存在小时级延迟，以 `manifest.json` 中的版本号为准。
+**国内访问 GitHub 下载较慢怎么办？**
+GitHub Releases 是唯一分发渠道，国内网络访问可能不如本地 CDN 稳定；如果下载缓慢或中断，可以稍后重试或切换网络。
 
 **发现问题怎么反馈？**
 在本仓库开 [Issue](../../issues)，请附上：平台与系统版本、HyperMusic 版本号、复现步骤。涉及崩溃请附日志。

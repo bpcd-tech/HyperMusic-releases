@@ -8,9 +8,7 @@
 
 [简体中文](README.md) · **English**
 
-<a href="https://dl.bpcd.tech/releases/r2-index.html"><img alt="International mirror" src="https://img.shields.io/badge/download-international%20dl.bpcd.tech-4c8bf5?style=flat-square"></a>
-<a href="https://dl.bpcd.site/releases/index.html"><img alt="China mirror" src="https://img.shields.io/badge/download-china%20dl.bpcd.site-ff6b35?style=flat-square"></a>
-<a href="../../releases"><img alt="Releases" src="https://img.shields.io/badge/releases-GitHub-181717?style=flat-square&logo=github"></a>
+<a href="../../releases"><img alt="Download" src="https://img.shields.io/badge/download-GitHub%20Releases-181717?style=flat-square&logo=github"></a>
 
 <img alt="platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20HarmonyOS-2f81f7?style=flat-square">
 <img alt="languages" src="https://img.shields.io/badge/languages-12-2ea043?style=flat-square">
@@ -67,13 +65,13 @@
 
 ## Download
 
-| Channel | Address | Best for |
-| --- | --- | --- |
-| 🌍 International | <https://dl.bpcd.tech/releases/r2-index.html> | Outside mainland China (Cloudflare R2) |
-| 🇨🇳 China | <https://dl.bpcd.site/releases/index.html> | Mainland China (Alibaba Cloud OSS) |
-| 🗄 Archive | [GitHub Releases](../../releases) | Older versions and checksums; speed may vary |
+All installers are published in **[GitHub Releases](../../releases)**:
 
-All three channels serve identical files that can be verified byte-for-byte. For macOS, Linux and iOS builds and store listings, refer to the official download page.
+- Latest release: [Releases](../../releases/latest)
+- Each stable version has its own tag (`v<version>`) with every platform package attached;
+- The website download buttons and the in-app update checker both point here.
+
+For macOS, Linux and iOS builds and store listings, refer to the official download page.
 
 ## Platforms & Packages
 
@@ -101,32 +99,30 @@ All three channels serve identical files that can be verified byte-for-byte. For
 
 ## Verify
 
-Each version folder includes `SHA256SUMS.txt` for byte-for-byte verification:
+Each GitHub Release lists the SHA-256 checksum of every attached package in its release notes. You can also verify a download locally:
 
 ```bash
 # Linux / macOS
-sha256sum -c SHA256SUMS.txt
+sha256sum hyper_music-*.msix
 
 # Windows PowerShell
 Get-FileHash .\hyper_music-*.msix -Algorithm SHA256
 ```
 
-Machine-readable manifests are also published as `manifest.json` (China channel) and `r2-manifest.json` (international channel).
-
 ## Release Process
 
-Every stable release is published under its own tag (`v<version>`) in [GitHub Releases](../../releases). The release includes all platform packages for that version; its notes provide a "platform × architecture" download table together with the changes in that release.
+Every stable release is published under its own tag (`v<version>`) in [GitHub Releases](../../releases). The release includes all platform packages for that version; its notes provide a "platform × architecture" download table, SHA-256 checksums and the changes in that release. The website and the in-app update checker use these GitHub Release URLs.
 
 ## FAQ
 
 **Why isn't the source code on GitHub?**
 HyperMusic is distributed as closed-source software. This repository exists solely to deliver installers and keep them verifiable.
 
-**Are the packages from the three channels identical?**
-Yes. For any given version, files published in all three places have identical sizes and SHA-256 checksums, so a package from one channel verifies against the others.
+**Where do the website download buttons point?**
+To the matching package in GitHub Releases. All platforms and older versions live in this repository's Releases.
 
-**Do Releases and the download site update at the same time?**
-The download site is the primary channel; GitHub Releases mirrors it as an archive, occasionally with a delay of a few hours. Use the version in `manifest.json` as the source of truth.
+**GitHub downloads are slow from my network — what can I do?**
+GitHub Releases is the only distribution channel, and access from some networks may be slower than a local CDN. If a download is slow or interrupted, retry later or switch networks.
 
 **How do I report an issue?**
 Open an [Issue](../../issues) in this repository and include your platform, OS version, HyperMusic version and steps to reproduce. Attach logs for crashes.
