@@ -6,6 +6,8 @@
 
 **跨平台本地音乐库播放器** — 以 Apple Music 的界面与交互为基准
 
+[简体中文](README.md) · [English](README.en.md)
+
 <a href="https://dl.bpcd.tech/releases/r2-index.html"><img alt="国际线路" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%9B%BD%E9%99%85%E7%BA%BF%E8%B7%AF%20dl.bpcd.tech-4c8bf5?style=flat-square"></a>
 <a href="https://dl.bpcd.site/releases/index.html"><img alt="国内线路" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%9B%BD%E5%86%85%E7%BA%BF%E8%B7%AF%20dl.bpcd.site-ff6b35?style=flat-square"></a>
 <a href="../../releases"><img alt="Releases" src="https://img.shields.io/badge/releases-GitHub-181717?style=flat-square&logo=github"></a>
@@ -131,15 +133,4 @@ HyperMusic 以闭源方式分发。本仓库只承担「把安装包送到用户
 
 ---
 
-<details>
-<summary><b>English</b></summary>
-
-**HyperMusic** is a cross-platform local music library player with an Apple Music–style interface, available for Windows, macOS, Linux, Android, iOS and HarmonyOS (including Android-based car head units and TV layouts). The UI ships with 12 languages and follows the system language automatically.
-
-This repository hosts **release artifacts only** — installers, checksums and release notes. The source code is not published on GitHub.
-
-- Download: [International (R2)](https://dl.bpcd.tech/releases/r2-index.html) · [China (OSS)](https://dl.bpcd.site/releases/index.html) · [GitHub Releases](../../releases)
-- Verify each download against `SHA256SUMS.txt` in the matching release folder or the checksums attached to each GitHub Release.
-- Found a problem? Open an [Issue](../../issues) with your platform, system version, HyperMusic version and steps to reproduce.
-
-</details>
+<p align="center"><a href="README.en.md">English README</a></p>
